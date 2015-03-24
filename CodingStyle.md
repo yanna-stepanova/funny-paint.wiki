@@ -4,8 +4,8 @@
 
 <table cellpadding=0 cellspacing=0 border=1>
 <tbody>
-<tr bgcolor="red"><td ><code>bool m_isUserCreated;</code></td><td>*Correct*</td></tr>
-<tr><td><code>bool m_usrCrtd;</code></td><td>*Wrong*</td></tr>
+<tr bgcolor="red"><td ><code>bool m_isUserCreated;</code></td><td>**Correct**</td></tr>
+<tr><td><code>bool m_usrCrtd;</code></td><td>**Wrong**</td></tr>
 </tbody>
 </table>
  * Base types:
@@ -13,9 +13,9 @@
 <table width="100%" cellspacing=0 border=1>
 <thead><th>Name</th><th>Example</th></thead>
 <tbody>
-<tr><td>Namespace</td><td><code>namespace Gui {
+<tr><td>Namespace</td><td><pre>namespace Gui {
     // Some code
-} // namespace Gui</code></td></tr>
+} // namespace Gui</pre></td></tr>
 <tr><td>Class/Structure/Union</td><td><code>class Variable;
 struct Rich;</code></td></tr>
 <tr><td>Enum</td><td><code>enum Tool
